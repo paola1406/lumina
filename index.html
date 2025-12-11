@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lúmina - Inicio</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="page-inicio">
+    <div class="layout">
+        <header class="topbar">
+            <div class="logo-area">
+                <img src="img/logo.png" alt="Logo Lúmina" class="logo-img">
+                <div class="title-block">
+                    <h1>LÚMINA</h1>
+                    <p class="tagline">"Acompañamos tu bienestar."</p>
+                </div>
+            </div>
+            <button class="menu-toggle" aria-label="Abrir menú de navegación">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </header>
+
+        <aside class="side-menu" id="sideMenu">
+            <h2>Menú</h2>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="info.html">Información y recursos</a></li>
+                <li><a href="test.html">Test AMAS-C</a></li>
+                <li><a href="pulso.html">Pulso emocional</a></li>
+            </ul>
+        </aside>
+
+        <main class="content">
+
+<section id="inicio" class="card hero">
+    <h2>Bienvenido a Lúmina</h2>
+    <p>
+        Lúmina es un espacio digital pensado para acompañarte en tu salud mental.
+        Busca ser un lugar seguro, cercano y práctico donde puedas encontrar
+        información confiable, herramientas breves y recursos de apoyo.
+    </p>
+    <div class="objectives">
+        <h3>Objetivos del proyecto</h3>
+        <ul>
+            <li>Crear un <strong>diario emocional</strong> que permita registrar cómo te sientes.</li>
+            <li>Crear una <strong>comunidad o red social interactiva</strong> alrededor de la salud mental.</li>
+            <li>Brindar un <strong>diagnóstico orientativo</strong> sobre salud mental mediante tests estandarizados.</li>
+            <li>Promover el <strong>autocuidado</strong> de la salud mental.</li>
+            <li>Brindar <strong>recursos de apoyo</strong> accesibles y confiables.</li>
+        </ul>
+    </div>
+    <p class="notice">
+        ⚠️ Esta página tiene fines educativos y de apoyo inicial. No sustituye la atención
+        profesional en salud mental. Si te sientes en riesgo o muy abrumado/a, busca ayuda con
+        un profesional o servicios de emergencia de tu país.
+    </p>
+</section>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const toggle = document.querySelector('.menu-toggle');
+        const menu = document.getElementById('sideMenu');
+        if (toggle && menu) {
+            toggle.addEventListener('click', function () {
+                menu.classList.toggle('open');
+            });
+            menu.querySelectorAll('a').forEach(function (link) {
+                link.addEventListener('click', function () {
+                    menu.classList.remove('open');
+                });
+            });
+        }
+    });
+    </script>
+</body>
+</html>

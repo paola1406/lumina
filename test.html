@@ -1,0 +1,624 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lúmina - Test AMAS-C</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="page-test">
+    <div class="layout">
+        <header class="topbar">
+            <div class="logo-area">
+                <img src="img/logo.png" alt="Logo Lúmina" class="logo-img">
+                <div class="title-block">
+                    <h1>LÚMINA</h1>
+                    <p class="tagline">"Acompañamos tu bienestar."</p>
+                </div>
+            </div>
+            <button class="menu-toggle" aria-label="Abrir menú de navegación">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </header>
+
+        <aside class="side-menu" id="sideMenu">
+            <h2>Menú</h2>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="info.html">Información y recursos</a></li>
+                <li><a href="test.html">Test AMAS-C</a></li>
+                <li><a href="pulso.html">Pulso emocional</a></li>
+            </ul>
+        </aside>
+
+        <main class="content">
+
+<section id="test-amas" class="card">
+    <h2>Test AMAS-C</h2>
+    <p>
+        El AMAS-C es un cuestionario que explora cómo te sientes frente a diferentes situaciones,
+        especialmente relacionadas con la ansiedad. Marca SÍ o NO según lo que describa mejor
+        cómo eres <strong>la mayor parte del tiempo</strong>.
+    </p>
+    <p class="notice">
+        ✅ Este resultado es solo orientativo y no representa un diagnóstico clínico.
+        Si tus respuestas te preocupan, acude con un profesional de salud mental.
+    </p>
+
+    <form id="amas-form">
+        <div class="amas-table">
+
+            <div class="amas-item">
+                <span class="amas-number">1.</span>
+                <span class="amas-question">Parecería que los demás hacen las cosas con mayor facilidad que yo.</span>
+                <label>
+                    <input type="radio" name="q1" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q1" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">2.</span>
+                <span class="amas-question">Me preocupo demasiado por las pruebas o exámenes.</span>
+                <label>
+                    <input type="radio" name="q2" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q2" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">3.</span>
+                <span class="amas-question">Siento que a los demás les desagrada la forma en que hago las cosas.</span>
+                <label>
+                    <input type="radio" name="q3" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q3" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">4.</span>
+                <span class="amas-question">Me cuesta trabajo tomar decisiones.</span>
+                <label>
+                    <input type="radio" name="q4" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q4" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">5.</span>
+                <span class="amas-question">Tengo problemas para conciliar el sueño la noche anterior a una prueba importante.</span>
+                <label>
+                    <input type="radio" name="q5" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q5" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">6.</span>
+                <span class="amas-question">Estoy preocupado(a) gran parte del tiempo.</span>
+                <label>
+                    <input type="radio" name="q6" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q6" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">7.</span>
+                <span class="amas-question">Me preocupo incluso por las pruebas breves y poco importantes.</span>
+                <label>
+                    <input type="radio" name="q7" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q7" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">8.</span>
+                <span class="amas-question">Siempre soy amable.</span>
+                <label>
+                    <input type="radio" name="q8" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q8" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">9.</span>
+                <span class="amas-question">Siento que alguien me va a decir que hago las cosas mal.</span>
+                <label>
+                    <input type="radio" name="q9" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q9" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">10.</span>
+                <span class="amas-question">Siempre soy educado(a).</span>
+                <label>
+                    <input type="radio" name="q10" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q10" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">11.</span>
+                <span class="amas-question">No importa cuánto estudie para un examen, nunca es suficiente.</span>
+                <label>
+                    <input type="radio" name="q11" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q11" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">12.</span>
+                <span class="amas-question">Los demás son más felices que yo.</span>
+                <label>
+                    <input type="radio" name="q12" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q12" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">13.</span>
+                <span class="amas-question">Me preocupa lo que otros piensen de mí.</span>
+                <label>
+                    <input type="radio" name="q13" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q13" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">14.</span>
+                <span class="amas-question">Resolver una prueba se me dificulta más a mí que a los demás.</span>
+                <label>
+                    <input type="radio" name="q14" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q14" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">15.</span>
+                <span class="amas-question">Me preocupa hacer lo correcto.</span>
+                <label>
+                    <input type="radio" name="q15" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q15" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">16.</span>
+                <span class="amas-question">Siempre soy bueno(a).</span>
+                <label>
+                    <input type="radio" name="q16" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q16" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">17.</span>
+                <span class="amas-question">En la mayoría de los exámenes, espero que mi calificación será peor de lo que resulta ser.</span>
+                <label>
+                    <input type="radio" name="q17" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q17" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">18.</span>
+                <span class="amas-question">Me preocupa lo que vaya a suceder.</span>
+                <label>
+                    <input type="radio" name="q18" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q18" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">19.</span>
+                <span class="amas-question">Es frecuente que se me describa como intranquilo(a).</span>
+                <label>
+                    <input type="radio" name="q19" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q19" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">20.</span>
+                <span class="amas-question">Me es difícil concentrarme en mis estudios.</span>
+                <label>
+                    <input type="radio" name="q20" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q20" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">21.</span>
+                <span class="amas-question">Siempre soy agradable con todos.</span>
+                <label>
+                    <input type="radio" name="q21" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q21" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">22.</span>
+                <span class="amas-question">Me es fácil que hieran mis sentimientos cuando me llaman la atención.</span>
+                <label>
+                    <input type="radio" name="q22" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q22" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">23.</span>
+                <span class="amas-question">Sin importar cuánto estudie para un examen, de todos modos me siento nervioso(a).</span>
+                <label>
+                    <input type="radio" name="q23" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q23" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">24.</span>
+                <span class="amas-question">Siempre digo la verdad.</span>
+                <label>
+                    <input type="radio" name="q24" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q24" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">25.</span>
+                <span class="amas-question">Me pongo nervioso(a) cuando las cosas no resultan bien para mí.</span>
+                <label>
+                    <input type="radio" name="q25" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q25" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">26.</span>
+                <span class="amas-question">Con frecuencia me siento sólo(a) o sin apoyo por parte de los demás.</span>
+                <label>
+                    <input type="radio" name="q26" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q26" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">27.</span>
+                <span class="amas-question">Odio tener exámenes.</span>
+                <label>
+                    <input type="radio" name="q27" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q27" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">28.</span>
+                <span class="amas-question">Nunca me enojo.</span>
+                <label>
+                    <input type="radio" name="q28" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q28" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">29.</span>
+                <span class="amas-question">Me preocupa cómo me está yendo en mis estudios.</span>
+                <label>
+                    <input type="radio" name="q29" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q29" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">30.</span>
+                <span class="amas-question">Me preocupa cómo me acuesto a dormir.</span>
+                <label>
+                    <input type="radio" name="q30" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q30" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">31.</span>
+                <span class="amas-question">Es frecuente que me sienta enfermo(a) antes de una prueba.</span>
+                <label>
+                    <input type="radio" name="q31" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q31" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">32.</span>
+                <span class="amas-question">Estoy nervioso(a).</span>
+                <label>
+                    <input type="radio" name="q32" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q32" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">33.</span>
+                <span class="amas-question">Los exámenes me ponen nervioso(a).</span>
+                <label>
+                    <input type="radio" name="q33" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q33" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">34.</span>
+                <span class="amas-question">Con frecuencia me siento inquieto(a).</span>
+                <label>
+                    <input type="radio" name="q34" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q34" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">35.</span>
+                <span class="amas-question">Me preocupa el futuro.</span>
+                <label>
+                    <input type="radio" name="q35" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q35" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">36.</span>
+                <span class="amas-question">Mis músculos se sienten tensos.</span>
+                <label>
+                    <input type="radio" name="q36" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q36" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">37.</span>
+                <span class="amas-question">Después de un examen, me siento preocupado(a) hasta que me entero de mi resultado.</span>
+                <label>
+                    <input type="radio" name="q37" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q37" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">38.</span>
+                <span class="amas-question">Me preocupo mucho por el pasado.</span>
+                <label>
+                    <input type="radio" name="q38" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q38" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">39.</span>
+                <span class="amas-question">Me siento nervioso(a) cuando tengo una prueba, incluso si estoy bien preparado(a).</span>
+                <label>
+                    <input type="radio" name="q39" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q39" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">40.</span>
+                <span class="amas-question">Es frecuente que me sienta acelerado(a) o intranquilo(a).</span>
+                <label>
+                    <input type="radio" name="q40" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q40" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">41.</span>
+                <span class="amas-question">Siempre me preocupo por las pruebas o exámenes.</span>
+                <label>
+                    <input type="radio" name="q41" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q41" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">42.</span>
+                <span class="amas-question">Me siento solo(a) aun cuando estoy acompañado(a) por otras personas.</span>
+                <label>
+                    <input type="radio" name="q42" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q42" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">43.</span>
+                <span class="amas-question">Es fácil que hieran mis sentimientos.</span>
+                <label>
+                    <input type="radio" name="q43" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q43" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">44.</span>
+                <span class="amas-question">A veces me preocupo tanto por una prueba que me duele la cabeza.</span>
+                <label>
+                    <input type="radio" name="q44" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q44" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">45.</span>
+                <span class="amas-question">Es frecuente que sienta mi cuerpo tenso.</span>
+                <label>
+                    <input type="radio" name="q45" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q45" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">46.</span>
+                <span class="amas-question">Es frecuente que me sienta cansado(a).</span>
+                <label>
+                    <input type="radio" name="q46" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q46" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">47.</span>
+                <span class="amas-question">En ocasiones noto que mi corazón late con mucha rapidez.</span>
+                <label>
+                    <input type="radio" name="q47" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q47" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">48.</span>
+                <span class="amas-question">Me simpatizan todas las personas que conozco.</span>
+                <label>
+                    <input type="radio" name="q48" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q48" value="no"> No
+                </label>
+            </div>
+
+            <div class="amas-item">
+                <span class="amas-number">49.</span>
+                <span class="amas-question">A veces me preocupo acerca de cosas que en realidad no tienen importancia.</span>
+                <label>
+                    <input type="radio" name="q49" value="si" required> Sí
+                </label>
+                <label>
+                    <input type="radio" name="q49" value="no"> No
+                </label>
+            </div>
+
+        </div>
+        <button type="submit" class="primary-btn">Ver resultado orientativo</button>
+    </form>
+
+    <div id="amas-resultado" class="result-box" aria-live="polite"></div>
+</section>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const toggle = document.querySelector('.menu-toggle');
+        const menu = document.getElementById('sideMenu');
+        if (toggle && menu) {
+            toggle.addEventListener('click', function () {
+                menu.classList.toggle('open');
+            });
+            menu.querySelectorAll('a').forEach(function (link) {
+                link.addEventListener('click', function () {
+                    menu.classList.remove('open');
+                });
+            });
+        }
+    });
+    </script>
+</body>
+</html>

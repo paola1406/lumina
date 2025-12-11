@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lúmina - Pulso emocional</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="page-pulso">
+    <div class="layout">
+        <header class="topbar">
+            <div class="logo-area">
+                <img src="img/logo.png" alt="Logo Lúmina" class="logo-img">
+                <div class="title-block">
+                    <h1>LÚMINA</h1>
+                    <p class="tagline">"Acompañamos tu bienestar."</p>
+                </div>
+            </div>
+            <button class="menu-toggle" aria-label="Abrir menú de navegación">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </header>
+
+        <aside class="side-menu" id="sideMenu">
+            <h2>Menú</h2>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="info.html">Información y recursos</a></li>
+                <li><a href="test.html">Test AMAS-C</a></li>
+                <li><a href="pulso.html">Pulso emocional</a></li>
+            </ul>
+        </aside>
+
+        <main class="content">
+
+<section id="pulso-emocional" class="card">
+    <h2>Pulso emocional: tu mini-check sobre la experiencia</h2>
+    <p>
+        Queremos escuchar tu voz. Responde este pequeño pulso emocional para saber
+        cómo te sentiste al usar Lúmina. Marca SÍ o NO en cada afirmación.
+    </p>
+
+    <form id="pulso-form">
+        <h3>1. Emoción que generó la página</h3>
+        <div class="pulso-group">
+            <label>¿Te sentiste un poco mejor después de visitar esta página?
+                <span>
+                    <input type="radio" name="p1" value="si" required> Sí
+                    <input type="radio" name="p1" value="no"> No
+                </span>
+            </label>
+            <label>¿Encontraste alguna frase, consejo o idea que te hizo sentir acompañado/a?
+                <span>
+                    <input type="radio" name="p2" value="si" required> Sí
+                    <input type="radio" name="p2" value="no"> No
+                </span>
+            </label>
+            <label>¿Esta página te hizo sentir menos solo/a, aunque fuera un poco?
+                <span>
+                    <input type="radio" name="p3" value="si" required> Sí
+                    <input type="radio" name="p3" value="no"> No
+                </span>
+            </label>
+        </div>
+
+        <h3>2. Utilidad del contenido</h3>
+        <div class="pulso-group">
+            <label>¿La información que viste te pareció clara y fácil de entender?
+                <span>
+                    <input type="radio" name="p4" value="si" required> Sí
+                    <input type="radio" name="p4" value="no"> No
+                </span>
+            </label>
+            <label>¿Sentiste que el contenido realmente puede ayudar a alguien como tú?
+                <span>
+                    <input type="radio" name="p5" value="si" required> Sí
+                    <input type="radio" name="p5" value="no"> No
+                </span>
+            </label>
+            <label>¿Aprendiste algo útil sobre cómo manejar una emoción o situación difícil?
+                <span>
+                    <input type="radio" name="p6" value="si" required> Sí
+                    <input type="radio" name="p6" value="no"> No
+                </span>
+            </label>
+        </div>
+
+        <h3>3. Seguridad y confianza</h3>
+        <div class="pulso-group">
+            <label>¿Te sentiste seguro/a al leer o navegar por esta página?
+                <span>
+                    <input type="radio" name="p7" value="si" required> Sí
+                    <input type="radio" name="p7" value="no"> No
+                </span>
+            </label>
+            <label>¿Sentiste que no estabas siendo juzgado/a por lo que sientes?
+                <span>
+                    <input type="radio" name="p8" value="si" required> Sí
+                    <input type="radio" name="p8" value="no"> No
+                </span>
+            </label>
+        </div>
+
+        <h3>4. Sobre la plataforma</h3>
+        <div class="pulso-group">
+            <label>¿Fue fácil encontrar lo que buscabas dentro de la página?
+                <span>
+                    <input type="radio" name="p9" value="si" required> Sí
+                    <input type="radio" name="p9" value="no"> No
+                </span>
+            </label>
+            <label>¿El diseño visual te generó calma o comodidad?
+                <span>
+                    <input type="radio" name="p10" value="si" required> Sí
+                    <input type="radio" name="p10" value="no"> No
+                </span>
+            </label>
+        </div>
+
+        <h3>5. Impacto central del proyecto</h3>
+        <div class="pulso-group">
+            <label>¿Esta página te motivaría a regresar cuando necesites un momento de apoyo?
+                <span>
+                    <input type="radio" name="p11" value="si" required> Sí
+                    <input type="radio" name="p11" value="no"> No
+                </span>
+            </label>
+        </div>
+
+        <button type="submit" class="primary-btn">Ver mensaje de resultado</button>
+    </form>
+
+    <div id="pulso-resultado" class="result-box" aria-live="polite"></div>
+</section>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const toggle = document.querySelector('.menu-toggle');
+        const menu = document.getElementById('sideMenu');
+        if (toggle && menu) {
+            toggle.addEventListener('click', function () {
+                menu.classList.toggle('open');
+            });
+            menu.querySelectorAll('a').forEach(function (link) {
+                link.addEventListener('click', function () {
+                    menu.classList.remove('open');
+                });
+            });
+        }
+    });
+    </script>
+</body>
+</html>
